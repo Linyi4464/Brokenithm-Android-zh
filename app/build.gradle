@@ -21,6 +21,9 @@ android {
         release {
             minifyEnabled true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            // CI builds a distributable release APK without a real signing key:
+            // fall back to the debug keystore so the artifact installs as-is.
+            signingConfig signingConfigs.debug
         }
     }
     compileOptions {
