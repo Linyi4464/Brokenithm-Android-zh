@@ -19,7 +19,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
             android:layout_marginBottom="16dp"
-            android:text="Brokenithm-Evolved Settings"
+            android:text="Brokenithm-Evolved 设置"
             android:textColor="@color/white"
             android:textSize="16sp"
             android:textStyle="bold"

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
 
-    <PreferenceCategory android:title="Common">
+    <PreferenceCategory android:title="通用">
 
         <CheckBoxPreference
             android:defaultValue="true"
@@ -12,7 +12,7 @@
             android:key="enable_nfc"
             android:title="@string/enable_nfc" />
     </PreferenceCategory>
-    <PreferenceCategory android:title="Touch Judge">
+    <PreferenceCategory android:title="触摸判定">
 
         <CheckBoxPreference
             android:defaultValue="false"
@@ -31,7 +31,7 @@
             android:singleLine="true"
             android:title="@string/extra_fat_touch_threshold" />
     </PreferenceCategory>
-    <PreferenceCategory android:title="Sensor">
+    <PreferenceCategory android:title="传感器">
 
         <EditTextPreference
             android:defaultValue="0.8"
